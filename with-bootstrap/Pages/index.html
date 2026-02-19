@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Website with Bootstrap</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark py-3">
+    <div class="container">
+        <a class="navbar-brand" href="#">Single Page Website</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link text-white" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link text-white" href="#services">Services</a></li>
+                <li class="nav-item"><a class="nav-link text-white" href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<section id="home" class="text-center py-5 bg-light">
+    <div class="container">
+        <h1>Welcome to My Website</h1>
+        <p>This website is built with Bootstrap.</p>
+    </div>
+</section>
+
+<section id="services" class="py-5 text-center">
+    <div class="container">
+        <h2>Our Services</h2>
+        <div class="row justify-content-center mt-4">
+            <div class="col-md-4 mb-3">
+                <div class="card bg-primary text-white p-4">
+                    Web Design
+                </div>
+            </div>
+            <div class="col-md-4 mb-3">
+                <div class="card bg-primary text-white p-4">
+                    UI/UX Design
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="py-5 bg-light text-center">
+    <div class="container">
+        <h2>Contact Us</h2>
+        <p>Email: abc@gmail.com</p>
+    </div>
+</section>
+
+<footer class="bg-dark text-white text-center py-3">
+    © 2026 Internship Assignment
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
